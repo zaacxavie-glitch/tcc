@@ -1,0 +1,43 @@
+[07-Jan-2026 08:26:51 UTC] PHP Parse error:  syntax error, unexpected identifier " " in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 2
+[07-Jan-2026 08:29:32 UTC] PHP Parse error:  syntax error, unexpected identifier " " in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 10
+[07-Jan-2026 08:35:51 UTC] PHP Warning:  Undefined variable $con in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 18
+[07-Jan-2026 08:35:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 18
+[07-Jan-2026 08:36:21 UTC] PHP Warning:  Undefined variable $con in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 18
+[07-Jan-2026 08:36:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 18
+[07-Jan-2026 09:24:02 UTC] PHP Warning:  Undefined variable $sbank in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 4
+[07-Jan-2026 09:24:02 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 613
+[07-Jan-2026 09:24:02 UTC] PHP Warning:  Trying to access array offset on null in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 613
+[07-Jan-2026 09:24:02 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 613
+[07-Jan-2026 09:24:02 UTC] PHP Warning:  Undefined variable $cur in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 639
+[07-Jan-2026 09:24:02 UTC] PHP Warning:  Undefined variable $rowrec in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 639
+[07-Jan-2026 09:24:02 UTC] PHP Warning:  Trying to access array offset on null in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 639
+[07-Jan-2026 09:24:02 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 639
+[07-Jan-2026 09:24:02 UTC] PHP Warning:  Undefined variable $rectrans in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 742
+[07-Jan-2026 09:24:02 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_num_rows(): Argument #1 ($result) must be of type mysqli_result, null given in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php:742
+Stack trace:
+#0 /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php(742): mysqli_num_rows(NULL)
+#1 {main}
+  thrown in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 742
+[08-Jan-2026 04:46:08 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 13
+[08-Jan-2026 04:46:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php:1) in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/header.php on line 22
+[08-Jan-2026 04:46:29 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 3
+[08-Jan-2026 04:46:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php:1) in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/header.php on line 22
+[08-Jan-2026 04:52:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dssmshu1_aegis.financial_transactions' doesn't exist in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php:12
+Stack trace:
+#0 /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php(12): mysqli_query(Object(mysqli), 'SELECT * FROM f...')
+#1 {main}
+  thrown in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/dashboard.php on line 12
+[08-Jan-2026 12:54:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'customername' in 'field list' in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/statement.php:22
+Stack trace:
+#0 /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/statement.php(22): mysqli->prepare('SELECT customer...')
+#1 {main}
+  thrown in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/statement.php on line 22
+[09-Jan-2026 09:00:30 UTC] PHP Parse error:  Unmatched '}' in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/trans2.php on line 144
+[09-Jan-2026 09:33:32 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/transferhistory.php on line 3
+[09-Jan-2026 09:33:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/transferhistory.php:1) in /home/dssmshu1/test2.dssmshublogs.com.ng/aegis/customer/header.php on line 22
